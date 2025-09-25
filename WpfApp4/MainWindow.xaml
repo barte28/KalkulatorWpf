@@ -1,0 +1,26 @@
+﻿<Window x:Class="WpfApp4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp4"
+        mc:Ignorable="d"
+        Title="Kalkulator1" Height="450" Width="800">
+    <StackPanel>
+        <Label>Podaj liczbę całkowitą</Label>
+        <TextBox x:Name="liczba1_textbox"/>
+        <TextBlock TextWrapping="Wrap">Podaj liczbę rzeczywistą</TextBlock>
+        <TextBox x:Name="liczba2_textbox"/>
+        <TextBlock/>
+        <Button Click="Button_Click_CalkiRzecz">Przypisz</Button>
+        <TextBlock/>
+        <Button Click="Button_Click_Silnia">Silna liczby całkowitej</Button>
+        <TextBlock/>
+        <Button Click="Button_Click_Potega">Potega (Podstawa rzeczywista, wykladnik calkowity)</Button>
+        <TextBlock/>
+        <Button Click="Button_Click_Suma_Cyfr">Suma cyfr w liczbie</Button>
+        <TextBlock></TextBlock>
+        <Button Click="Button_Click">Dzielniki liczby</Button>
+        <ListView x:Name="ListaDzielnikowListView"></ListView>
+    </StackPanel>
+</Window>
